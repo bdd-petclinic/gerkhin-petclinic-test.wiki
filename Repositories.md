@@ -6,6 +6,7 @@
 1. https://github.com/noorulhaq/spring-petclinic/blob/master/spring-petclinic-it/src/test/resources/features/search_vets/search_vets.feature
 
 ## https://github.com/karamfilovs/petclinic/
+1. https://github.com/karamfilovs/petclinic/blob/master/src/test/java/feature/Owner.feature
 
 ## https://github.com/karamfilovs/petclinic/
 
