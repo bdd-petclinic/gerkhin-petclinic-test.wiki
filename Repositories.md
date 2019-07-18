@@ -7,8 +7,3 @@
 
 ## https://github.com/karamfilovs/petclinic/
 1. https://github.com/karamfilovs/petclinic/blob/master/src/test/java/feature/Owner.feature
-## https://libraries.io/github/danhaywood/isis-app-petclinic
-
-## https://github.com/som-one/zarif-kherkin
-
-## https://github.com/winterbe/expekt
